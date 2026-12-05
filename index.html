@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Dental Care | Modern Family &amp; Cosmetic Dentist in San Francisco</title>
+  <meta name="description"
+    content="Gentle, modern dentistry in San Francisco: general care, implants, orthodontics, whitening and root canals. Same-day slots and emergency care. Book online.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#F5F1E8">
+  <!-- TODO: replace with the live domain before launch (also in sitemap.xml, robots.txt, JSON-LD) -->
+  <link rel="canonical" href="https://novadentalcare.com/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nova Dental Care">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://novadentalcare.com/">
+  <meta property="og:title" content="Nova Dental Care | Modern, Gentle, Expert Dentistry in San Francisco">
+  <meta property="og:description"
+    content="Advanced technology with a calm, human touch. Book your appointment at Nova Dental Care today.">
+  <meta property="og:image" content="https://novadentalcare.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nova Dental Care — modern, gentle, expert dentistry">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icons -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Self-hosted fonts (no third-party font requests) -->
+  <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/hanken-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="preload" as="image" fetchpriority="high"
+    href="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=70&w=800&auto=format&fit=crop"
+    imagesrcset="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=70&w=480&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=70&w=800&auto=format&fit=crop 800w"
+    imagesizes="(max-width: 1024px) 80vw, 480px">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Dentist", "LocalBusiness"],
+        "@id": "https://novadentalcare.com/#clinic",
+        "name": "Nova Dental Care",
+        "url": "https://novadentalcare.com/",
+        "image": "https://novadentalcare.com/og-image.jpg",
+        "logo": "https://novadentalcare.com/favicon.svg",
+        "description": "Premium general, cosmetic and restorative dentistry with a modern, gentle approach.",
+        "telephone": "+1-555-234-9800",
+        "email": "hello@novadentalcare.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "482 Meridian Avenue, Suite 200",
+          "addressLocality": "San Francisco",
+          "addressRegion": "CA",
+          "postalCode": "94107",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [{
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:00",
+          "closes": "19:00"
+        }],
+        "medicalSpecialty": "Dentistry",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Dental services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "General Dentistry" } },
+            { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Cosmetic Dentistry" } },
+            { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Dental Implants" } },
+            { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Orthodontics" } },
+            { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Teeth Whitening" } },
+            { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Root Canal Therapy" } }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://novadentalcare.com/#website",
+        "url": "https://novadentalcare.com/",
+        "name": "Nova Dental Care",
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Do you accept dental insurance?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, we work with most major dental insurance providers and will help you understand your coverage before treatment begins." } },
+          { "@type": "Question", "name": "How do I prepare for my first visit?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Simply bring a valid ID and your insurance card if you have one. Arrive 10 minutes early to complete a short intake form." } },
+          { "@type": "Question", "name": "Do you offer emergency dental care?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, we reserve same-day emergency slots and have an after-hours line for urgent dental pain or trauma." } },
+          { "@type": "Question", "name": "Is teeth whitening safe for sensitive teeth?",
+            "acceptedAnswer": { "@type": "Answer", "text": "We offer sensitivity-friendly whitening formulas and always assess your enamel and gum health beforehand." } },
+          { "@type": "Question", "name": "Can children be seen at Nova Dental Care?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Absolutely — several of our dentists specialize in gentle pediatric care for children of all ages." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Shared SVG symbols -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- The "nova": a four-point spark, used as the brand's recurring motif -->
+      <symbol id="spark" viewBox="0 0 24 24">
+        <path d="M12 0c.6 7 5 11.4 12 12-7 .6-11.4 5-12 12-.6-7-5-11.4-12-12C7 11.4 11.4 7 12 0z" />
+      </symbol>
+      <symbol id="tooth" viewBox="0 0 34 34">
+        <path
+          d="M17 9c-2.3 0-3.8 1.5-5.1 1.5-1.4 0-2.7-1-4.1-1-2.3 0-4.6 1.9-4.6 5.7 0 4.9 3.2 10.8 5.4 10.8 1.3 0 1.7-.8 3.1-.8s1.7.8 3.1.8c2.3 0 5.4-6.3 5.4-10.8 0-3.8-2.2-5.7-4.6-5.7-1.4 0-2.7 1-4.1 1"
+          transform="scale(0.72) translate(6,5)" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </symbol>
+      <symbol id="check" viewBox="0 0 24 24">
+        <path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </symbol>
+      <symbol id="clock" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 8v4l3 3" />
+          <circle cx="12" cy="12" r="9" />
+        </g>
+      </symbol>
+      <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#FF5B2E" />
+        <stop offset="100%" stop-color="#FFB38F" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div class="scroll-progress" role="presentation"></div>
+  <div class="custom-cursor" aria-hidden="true"><span></span></div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#top" class="logo" aria-label="Nova Dental Care home">
+        <svg class="logo-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+          <rect width="34" height="34" rx="11" fill="currentColor" />
+          <use href="#tooth" fill="#F5F1E8" />
+        </svg>
+        <span class="logo-word">Nova<em>Dental</em></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#why-us">Why Us</a>
+        <a class="nav-link" href="#doctors">Doctors</a>
+        <a class="nav-link" href="#testimonials">Reviews</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#booking" class="btn btn-primary" data-magnetic><span>Book Appointment</span></a>
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <a class="nav-link" href="#services">Services</a>
+    <a class="nav-link" href="#why-us">Why Us</a>
+    <a class="nav-link" href="#doctors">Doctors</a>
+    <a class="nav-link" href="#testimonials">Reviews</a>
+    <a class="nav-link" href="#gallery">Gallery</a>
+    <a class="nav-link" href="#faq">FAQ</a>
+    <a class="nav-link" href="#contact">Contact</a>
+    <a href="#booking" class="btn btn-primary btn-block"><span>Book Appointment</span></a>
+  </nav>
+
+  <main id="main">
+    <div id="top"></div>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+      <svg class="hero-star" data-parallax="0.12" aria-hidden="true">
+        <use href="#spark" />
+      </svg>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="eyebrow hero-in" style="--d:0"><svg width="12" height="12" aria-hidden="true">
+              <use href="#spark" />
+            </svg> Premium Dental Care</div>
+          <h1>
+            <span class="w"><span style="--i:0">Your</span></span>
+            <span class="w"><span style="--i:1">smile</span></span>
+            <span class="w"><span style="--i:2">deserves</span></span>
+            <span class="w accent"><span style="--i:3"><em>extraordinary</em></span></span>
+            <span class="w"><span style="--i:4">care.</span></span>
+          </h1>
+          <p class="hero-desc hero-in" style="--d:6">Nova Dental Care blends advanced technology with a calm, human touch —
+            so every visit feels less like a dentist appointment and more like a moment of care designed around you.
+          </p>
+          <div class="hero-ctas hero-in" style="--d:7">
+            <a href="#booking" class="btn btn-primary" data-magnetic><span>Book Appointment</span></a>
+            <a href="#services" class="btn btn-secondary"><span>Explore Services</span></a>
+          </div>
+          <div class="hero-trust hero-in" style="--d:8">
+            <div class="avatar-stack" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=70&w=84&auto=format&fit=crop"
+                alt="" width="42" height="42" loading="lazy" decoding="async">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=70&w=84&auto=format&fit=crop"
+                alt="" width="42" height="42" loading="lazy" decoding="async">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=70&w=84&auto=format&fit=crop"
+                alt="" width="42" height="42" loading="lazy" decoding="async">
+            </div>
+            <div class="rating-line">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span class="rating-text">4.9/5 from 5,000+ happy patients</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D stage: layers sit at different depths and respond to the pointer -->
+        <div class="stage hero-in" style="--d:3">
+          <div class="stage-inner" data-tilt-stage>
+            <div class="layer l-ring" style="--z:-40px" aria-hidden="true"></div>
+            <div class="layer l-arch" style="--z:0px">
+              <img
+                src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=70&w=800&auto=format&fit=crop"
+                srcset="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=70&w=480&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=70&w=800&auto=format&fit=crop 800w"
+                sizes="(max-width: 1024px) 80vw, 480px" width="800" height="1000"
+                alt="Smiling patient at Nova Dental Care in San Francisco" fetchpriority="high" decoding="async">
+            </div>
+
+            <div class="layer l-seal" style="--z:70px" aria-hidden="true">
+              <svg viewBox="0 0 120 120" class="seal-text">
+                <defs>
+                  <path id="sealPath" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0" />
+                </defs>
+                <text><textPath href="#sealPath" textLength="283" lengthAdjust="spacing">GENTLE · MODERN · EXPERT ·</textPath></text>
+              </svg>
+              <svg class="seal-core" width="26" height="26">
+                <use href="#spark" />
+              </svg>
+            </div>
+
+            <div class="layer floating-card card-top" style="--z:90px" aria-hidden="true">
+              <div class="fc-icon"><svg width="18" height="18">
+                  <use href="#check" />
+                </svg></div>
+              <div>
+                <div class="fc-title">Painless Visit</div>
+                <div class="fc-sub">Gentle, modern care</div>
+              </div>
+            </div>
+
+            <div class="layer floating-card card-bottom" style="--z:60px" aria-hidden="true">
+              <div class="fc-icon"><svg width="18" height="18">
+                  <use href="#clock" />
+                </svg></div>
+              <div>
+                <div class="fc-title">Same-Day Slots</div>
+                <div class="fc-sub">Book in 60 seconds</div>
+              </div>
+            </div>
+
+            <div class="layer gauge-card" style="--z:110px" aria-hidden="true">
+              <div class="gauge-ring">
+                <svg viewBox="0 0 64 64">
+                  <circle class="track" cx="32" cy="32" r="28"></circle>
+                  <circle class="progress" cx="32" cy="32" r="28"></circle>
+                </svg>
+                <div class="gauge-num">0%</div>
+              </div>
+              <div class="gauge-label">
+                <div class="fc-title">Smile Confidence</div>
+                <div class="fc-sub">Avg. patient outcome</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TRUST STRIP ==================== -->
+    <section class="trust-strip" aria-label="Nova Dental Care in numbers">
+      <div class="container trust-grid">
+        <div class="trust-item reveal">
+          <span class="trust-num"><span data-count="5000" data-suffix="+">5,000+</span></span>
+          <span class="trust-label">Happy Patients</span>
+        </div>
+        <div class="trust-item reveal" style="--rd:1">
+          <span class="trust-num"><span data-count="15" data-suffix="+">15+</span></span>
+          <span class="trust-label">Years Experience</span>
+        </div>
+        <div class="trust-item reveal" style="--rd:2">
+          <span class="trust-num"><span data-count="10" data-suffix="+">10+</span></span>
+          <span class="trust-label">Expert Dentists</span>
+        </div>
+        <div class="trust-item reveal" style="--rd:3">
+          <span class="trust-num"><span data-count="4.9" data-suffix="★">4.9★</span></span>
+          <span class="trust-label">Patient Rating</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section services" id="services">
+      <div class="container services-inner">
+        <div class="section-head sticky-head reveal">
+          <div class="eyebrow"><svg width="12" height="12" aria-hidden="true">
+              <use href="#spark" />
+            </svg> What We Offer</div>
+          <h2 class="section-title">Complete care, under one <em>calm</em> roof.</h2>
+          <p class="section-desc">From routine checkups to full smile transformations, every treatment is delivered
+            with precision and warmth.</p>
+        </div>
+
+        <div class="svc-list">
+          <article class="svc reveal">
+            <span class="svc-n" aria-hidden="true">01</span>
+            <div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" aria-hidden="true">
+                <path
+                  d="M12 21C7.5 17 4 13.5 4 9.5 4 6.5 6.2 4 9 4c1.4 0 2.6.7 3 2 .4-1.3 1.6-2 3-2 2.8 0 5 2.5 5 5.5 0 4-3.5 7.5-8 11.5z" />
+              </svg></div>
+            <div class="svc-body">
+              <h3>General Dentistry</h3>
+              <p>Comprehensive checkups, cleanings, and preventive care to keep your smile healthy year-round.</p>
+            </div>
+            <a href="#booking" class="svc-link" data-service="General Dentistry" aria-label="Learn more about General Dentistry"><span>Learn more</span><svg
+                width="18" height="18" aria-hidden="true">
+                <use href="#arrow" />
+              </svg></a>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc-n" aria-hidden="true">02</span>
+            <div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" aria-hidden="true">
+                <path d="M4 8s2-4 8-4 8 4 8 4M6 12h12M8 16h8" />
+              </svg></div>
+            <div class="svc-body">
+              <h3>Cosmetic Dentistry</h3>
+              <p>Veneers, bonding, and smile makeovers crafted to look natural and feel confident.</p>
+            </div>
+            <a href="#booking" class="svc-link" data-service="Cosmetic Dentistry" aria-label="Learn more about Cosmetic Dentistry"><span>Learn more</span><svg
+                width="18" height="18" aria-hidden="true">
+                <use href="#arrow" />
+              </svg></a>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc-n" aria-hidden="true">03</span>
+            <div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="8" r="3" />
+                <path d="M12 11v10M8 21h8" />
+              </svg></div>
+            <div class="svc-body">
+              <h3>Dental Implants</h3>
+              <p>Permanent, natural-feeling tooth replacement using the latest implant technology.</p>
+            </div>
+            <a href="#booking" class="svc-link" data-service="Dental Implants" aria-label="Learn more about Dental Implants"><span>Learn more</span><svg
+                width="18" height="18" aria-hidden="true">
+                <use href="#arrow" />
+              </svg></a>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc-n" aria-hidden="true">04</span>
+            <div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" aria-hidden="true">
+                <path d="M4 6h16M6 6v6a6 6 0 0012 0V6M9 21h6" />
+              </svg></div>
+            <div class="svc-body">
+              <h3>Orthodontics</h3>
+              <p>Traditional braces and clear aligners for a straighter smile at any age.</p>
+            </div>
+            <a href="#booking" class="svc-link" data-service="Orthodontics" aria-label="Learn more about Orthodontics"><span>Learn more</span><svg
+                width="18" height="18" aria-hidden="true">
+                <use href="#arrow" />
+              </svg></a>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc-n" aria-hidden="true">05</span>
+            <div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6l-5 3.6 1.9-5.8L4 8.8h6.1z" />
+              </svg></div>
+            <div class="svc-body">
+              <h3>Teeth Whitening</h3>
+              <p>Professional-grade whitening for noticeably brighter results in a single visit.</p>
+            </div>
+            <a href="#booking" class="svc-link" data-service="Teeth Whitening" aria-label="Learn more about Teeth Whitening"><span>Learn more</span><svg
+                width="18" height="18" aria-hidden="true">
+                <use href="#arrow" />
+              </svg></a>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc-n" aria-hidden="true">06</span>
+            <div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" aria-hidden="true">
+                <path d="M12 2v20M2 12h20" stroke-linecap="round" />
+                <circle cx="12" cy="12" r="9" />
+              </svg></div>
+            <div class="svc-body">
+              <h3>Root Canal Therapy</h3>
+              <p>Comfortable, precise treatment to save damaged teeth and relieve pain quickly.</p>
+            </div>
+            <a href="#booking" class="svc-link" data-service="Root Canal Therapy" aria-label="Learn more about Root Canal Therapy"><span>Learn more</span><svg
+                width="18" height="18" aria-hidden="true">
+                <use href="#arrow" />
+              </svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section class="section section-sand why" id="why-us">
+      <div class="container why-inner">
+        <div class="why-visual reveal">
+          <div class="why-frame" data-reveal-img>
+            <img data-parallax-img
+              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=70&w=720&auto=format&fit=crop"
+              srcset="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=70&w=480&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=70&w=720&auto=format&fit=crop 720w"
+              sizes="(max-width: 1024px) 80vw, 480px" width="720" height="880"
+              alt="Calm, modern treatment room at Nova Dental Care" loading="lazy" decoding="async">
+          </div>
+          <div class="why-badge">
+            <span class="num">98%</span>
+            <span class="label">Patient satisfaction rate</span>
+          </div>
+        </div>
+
+        <div class="why-content reveal">
+          <div class="eyebrow"><svg width="12" height="12" aria-hidden="true">
+              <use href="#spark" />
+            </svg> Why Nova Dental</div>
+          <h2 class="section-title">Care that feels different from the <em>first hello.</em></h2>
+          <p class="section-desc">We built Nova around one idea: dental visits shouldn't be something you dread. Every
+            detail — from our calm interiors to our gentle clinicians — is designed to put you at ease.</p>
+
+          <ol class="why-list">
+            <li class="why-item">
+              <span class="why-n" aria-hidden="true">i.</span>
+              <div>
+                <h3>Advanced Technology</h3>
+                <p>Digital X-rays, 3D imaging, and laser dentistry for precise, comfortable treatment.</p>
+              </div>
+            </li>
+            <li class="why-item">
+              <span class="why-n" aria-hidden="true">ii.</span>
+              <div>
+                <h3>Board-Certified Specialists</h3>
+                <p>Our team is trained across every discipline, from pediatric to cosmetic dentistry.</p>
+              </div>
+            </li>
+            <li class="why-item">
+              <span class="why-n" aria-hidden="true">iii.</span>
+              <div>
+                <h3>Transparent Pricing</h3>
+                <p>Clear treatment plans and costs upfront — no surprises at checkout.</p>
+              </div>
+            </li>
+          </ol>
+
+          <a href="#booking" class="btn btn-primary" data-magnetic><span>Schedule a Visit</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DOCTORS ==================== -->
+    <section class="section" id="doctors">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><svg width="12" height="12" aria-hidden="true">
+              <use href="#spark" />
+            </svg> Meet The Team</div>
+          <h2 class="section-title">Dentists you'll actually look <em>forward</em> to seeing.</h2>
+          <p class="section-desc">Our specialists combine deep expertise with a genuinely warm chairside manner.</p>
+        </div>
+
+        <div class="doctors-grid">
+          <article class="doctor-card reveal" data-tilt>
+            <div class="doctor-photo">
+              <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=70&w=480&auto=format&fit=crop"
+                width="480" height="560" alt="Dr. Elena Marsh, cosmetic dentist at Nova Dental Care" loading="lazy"
+                decoding="async">
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. Elena Marsh</h3>
+              <div class="doc-role">Cosmetic Dentistry</div>
+              <div class="doc-exp"><svg width="14" height="14" aria-hidden="true">
+                  <use href="#clock" />
+                </svg> 12 years experience</div>
+            </div>
+          </article>
+
+          <article class="doctor-card reveal" data-tilt>
+            <div class="doctor-photo">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=70&w=480&auto=format&fit=crop"
+                width="480" height="560" alt="Dr. Samuel Okafor, dental implant specialist at Nova Dental Care"
+                loading="lazy" decoding="async">
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. Samuel Okafor</h3>
+              <div class="doc-role">Dental Implants</div>
+              <div class="doc-exp"><svg width="14" height="14" aria-hidden="true">
+                  <use href="#clock" />
+                </svg> 16 years experience</div>
+            </div>
+          </article>
+
+          <article class="doctor-card reveal" data-tilt>
+            <div class="doctor-photo">
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=70&w=480&auto=format&fit=crop"
+                width="480" height="560" alt="Dr. Priya Nandakumar, orthodontist at Nova Dental Care" loading="lazy"
+                decoding="async">
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. Priya Nandakumar</h3>
+              <div class="doc-role">Orthodontics</div>
+              <div class="doc-exp"><svg width="14" height="14" aria-hidden="true">
+                  <use href="#clock" />
+                </svg> 9 years experience</div>
+            </div>
+          </article>
+
+          <article class="doctor-card reveal" data-tilt>
+            <div class="doctor-photo">
+              <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=70&w=480&auto=format&fit=crop"
+                width="480" height="560" alt="Dr. James Whitfield, general dentist at Nova Dental Care" loading="lazy"
+                decoding="async">
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. James Whitfield</h3>
+              <div class="doc-role">General Dentistry</div>
+              <div class="doc-exp"><svg width="14" height="14" aria-hidden="true">
+                  <use href="#clock" />
+                </svg> 14 years experience</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section section-dark testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><svg width="12" height="12" aria-hidden="true">
+              <use href="#spark" />
+            </svg> Patient Stories</div>
+          <h2 class="section-title">Loved by thousands of <em>smiles.</em></h2>
+        </div>
+
+        <div class="testimonials-wrap reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <div class="testimonial-track">
+            <div class="testimonial-slides">
+              <figure class="testimonial-slide active">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <blockquote class="testimonial-quote">I used to dread the dentist. Nova completely changed that — the team
+                  is gentle, explains everything, and the space genuinely feels calming.</blockquote>
+                <figcaption class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=70&w=104&auto=format&fit=crop"
+                    alt="" width="52" height="52" loading="lazy" decoding="async">
+                  <div>
+                    <div class="t-name">Amara Chen</div>
+                    <div class="t-role">Patient since 2021</div>
+                  </div>
+                </figcaption>
+              </figure>
+              <figure class="testimonial-slide">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <blockquote class="testimonial-quote">My implant procedure was seamless from consultation to recovery. Dr.
+                  Okafor walked me through every step and the results look completely natural.</blockquote>
+                <figcaption class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=70&w=104&auto=format&fit=crop"
+                    alt="" width="52" height="52" loading="lazy" decoding="async">
+                  <div>
+                    <div class="t-name">Daniel Reyes</div>
+                    <div class="t-role">Patient since 2019</div>
+                  </div>
+                </figcaption>
+              </figure>
+              <figure class="testimonial-slide">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <blockquote class="testimonial-quote">Booking was effortless and the whitening results exceeded what I
+                  expected. Easily the most relaxed I've ever felt at a dental office.</blockquote>
+                <figcaption class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?q=70&w=104&auto=format&fit=crop"
+                    alt="" width="52" height="52" loading="lazy" decoding="async">
+                  <div>
+                    <div class="t-name">Sofia Marchetti</div>
+                    <div class="t-role">Patient since 2022</div>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="testimonial-controls">
+            <button class="testimonial-arrow prev" aria-label="Previous testimonial"><svg width="18" height="18"
+                style="transform:scaleX(-1)" aria-hidden="true">
+                <use href="#arrow" />
+              </svg></button>
+            <div class="testimonial-dots" role="group" aria-label="Testimonial navigation"></div>
+            <button class="testimonial-arrow next" aria-label="Next testimonial"><svg width="18" height="18"
+                aria-hidden="true">
+                <use href="#arrow" />
+              </svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY ==================== -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><svg width="12" height="12" aria-hidden="true">
+              <use href="#spark" />
+            </svg> Take A Look Inside</div>
+          <h2 class="section-title">A space designed to put you <em>at ease.</em></h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item g1" data-reveal-img>
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=70&w=720&auto=format&fit=crop"
+              width="720" height="720" alt="Nova Dental Care reception area" loading="lazy" decoding="async">
+            <figcaption class="gallery-overlay">Reception Lounge</figcaption>
+          </figure>
+          <figure class="gallery-item g2" data-reveal-img>
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=70&w=480&auto=format&fit=crop"
+              width="480" height="480" alt="Patient during a gentle dental checkup" loading="lazy" decoding="async">
+            <figcaption class="gallery-overlay">Patient Care</figcaption>
+          </figure>
+          <figure class="gallery-item g3" data-reveal-img>
+            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=70&w=480&auto=format&fit=crop"
+              width="480" height="720" alt="Modern dental treatment room" loading="lazy" decoding="async">
+            <figcaption class="gallery-overlay">Treatment Room</figcaption>
+          </figure>
+          <figure class="gallery-item g4" data-reveal-img>
+            <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?q=70&w=480&auto=format&fit=crop"
+              width="480" height="480" alt="Advanced dental equipment and tools" loading="lazy" decoding="async">
+            <figcaption class="gallery-overlay">Advanced Equipment</figcaption>
+          </figure>
+          <figure class="gallery-item g5" data-reveal-img>
+            <img src="https://images.unsplash.com/photo-1758691462878-6edc3d3da1be?q=70&w=720&auto=format&fit=crop"
+              width="720" height="480" alt="Dentist consulting with a patient" loading="lazy" decoding="async">
+            <figcaption class="gallery-overlay">Consultation</figcaption>
+          </figure>
+          <figure class="gallery-item g6" data-reveal-img>
+            <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?q=70&w=720&auto=format&fit=crop"
+              width="720" height="480" alt="Smiling family at the dental clinic" loading="lazy" decoding="async">
+            <figcaption class="gallery-overlay">Family Dentistry</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BOOK APPOINTMENT ==================== -->
+    <section class="section booking-section" id="booking">
+      <div class="booking reveal">
+        <div class="booking-inner">
+          <div class="booking-copy">
+            <div class="eyebrow"><svg width="12" height="12" aria-hidden="true">
+                <use href="#spark" />
+              </svg> Book Your Visit</div>
+            <h2>Let's get your smile on the <em>calendar.</em></h2>
+            <p>Tell us a little about what you need — our care team will confirm your appointment within one business
+              hour.</p>
+            <ul class="booking-perks">
+              <li><svg width="18" height="18" aria-hidden="true">
+                  <use href="#check" />
+                </svg> Same-day slots available</li>
+              <li><svg width="18" height="18" aria-hidden="true">
+                  <use href="#check" />
+                </svg> Free initial consultation</li>
+              <li><svg width="18" height="18" aria-hidden="true">
+                  <use href="#check" />
+                </svg> Flexible payment plans</li>
+            </ul>
+          </div>
+
+          <form class="booking-form" id="booking-form" novalidate>
+            <div class="form-success" role="status" aria-live="polite">
+              <svg width="20" height="20" aria-hidden="true">
+                <use href="#check" />
+              </svg>
+              Thanks! Your request was received — we'll confirm shortly.
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <input type="text" id="name" name="name" placeholder=" " autocomplete="name" required>
+                <label for="name">Full Name</label>
+              </div>
+              <div class="field">
+                <input type="tel" id="phone" name="phone" placeholder=" " autocomplete="tel" required>
+                <label for="phone">Phone Number</label>
+              </div>
+              <div class="field field-full">
+                <input type="email" id="email" name="email" placeholder=" " autocomplete="email" required>
+                <label for="email">Email Address</label>
+              </div>
+              <div class="field">
+                <select id="service" name="service" required>
+                  <option value="" disabled selected></option>
+                  <option>General Dentistry</option>
+                  <option>Cosmetic Dentistry</option>
+                  <option>Dental Implants</option>
+                  <option>Orthodontics</option>
+                  <option>Teeth Whitening</option>
+                  <option>Root Canal Therapy</option>
+                </select>
+                <label for="service">Service Needed</label>
+              </div>
+              <div class="field">
+                <input type="date" id="date" name="date" placeholder=" " required>
+                <label for="date">Preferred Date</label>
+              </div>
+              <div class="field field-full">
+                <textarea id="message" name="message" placeholder=" "></textarea>
+                <label for="message">Message (optional)</label>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block form-submit"><span>Request Appointment</span></button>
+            <p class="form-note">No payment required now — this is a request only.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section section-sand" id="faq">
+      <div class="container faq-inner">
+        <div class="section-head sticky-head reveal">
+          <div class="eyebrow"><svg width="12" height="12" aria-hidden="true">
+              <use href="#spark" />
+            </svg> Common Questions</div>
+          <h2 class="section-title">Answers before you <em>ask.</em></h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <h3><button class="faq-question" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+                Do you accept dental insurance?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button></h3>
+            <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <div>
+                <p>Yes, we work with most major dental insurance providers and will help you understand your coverage
+                  before treatment begins.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-question" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+                How do I prepare for my first visit?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button></h3>
+            <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <div>
+                <p>Simply bring a valid ID and your insurance card if you have one. Arrive 10 minutes early to complete
+                  a short intake form.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-question" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+                Do you offer emergency dental care?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button></h3>
+            <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <div>
+                <p>Yes, we reserve same-day emergency slots and have an after-hours line for urgent dental pain or
+                  trauma.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-question" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+                Is teeth whitening safe for sensitive teeth?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button></h3>
+            <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <div>
+                <p>We offer sensitivity-friendly whitening formulas and always assess your enamel and gum health
+                  beforehand.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-question" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+                Can children be seen at Nova Dental Care?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button></h3>
+            <div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <div>
+                <p>Absolutely — several of our dentists specialize in gentle pediatric care for children of all ages.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><svg width="12" height="12" aria-hidden="true">
+              <use href="#spark" />
+            </svg> Visit Us</div>
+          <h2 class="section-title">Find your way to <em>Nova.</em></h2>
+        </div>
+
+        <div class="contact-inner reveal">
+          <a class="contact-map"
+            href="https://www.google.com/maps/search/?api=1&query=482+Meridian+Avenue+Suite+200+San+Francisco+CA+94107"
+            target="_blank" rel="noopener" aria-label="Open Nova Dental Care in Google Maps">
+            <svg class="map-art" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-linecap="round">
+                <path d="M-20 120 L420 70" stroke-width="14" opacity=".16" />
+                <path d="M-20 300 L420 330" stroke-width="10" opacity=".14" />
+                <path d="M110 -20 L150 420" stroke-width="12" opacity=".16" />
+                <path d="M300 -20 L270 420" stroke-width="9" opacity=".13" />
+                <path d="M-20 210 L420 205" stroke-width="5" opacity=".12" />
+                <path d="M200 -20 L210 420" stroke-width="5" opacity=".12" />
+                <path d="M-20 30 L420 190" stroke-width="3" opacity=".1" />
+                <path d="M-20 380 L420 250" stroke-width="3" opacity=".1" />
+              </g>
+              <path d="M-20 255 Q120 230 220 262 T420 240" fill="none" stroke="#FF5B2E" stroke-width="3"
+                stroke-dasharray="3 9" stroke-linecap="round" opacity=".55" />
+            </svg>
+            <div class="map-pin">
+              <div class="map-ripple" aria-hidden="true"></div>
+              <div class="pin-dot"><svg width="22" height="22" aria-hidden="true">
+                  <use href="#spark" />
+                </svg></div>
+              <span>Nova Dental Care</span>
+              <small>Get directions ↗</small>
+            </div>
+          </a>
+
+          <address class="contact-cards">
+            <div class="contact-two">
+              <div class="contact-card">
+                <span class="cc-label">Phone</span>
+                <a href="tel:+15552349800">+1 (555) 234-9800</a>
+              </div>
+              <div class="contact-card">
+                <span class="cc-label">Email</span>
+                <a href="mailto:hello@novadentalcare.com">hello@novadentalcare.com</a>
+              </div>
+            </div>
+            <div class="contact-two">
+              <div class="contact-card">
+                <span class="cc-label">Hours</span>
+                <p>Mon–Sat: 8am–7pm<br>Sun: Closed</p>
+              </div>
+              <div class="contact-card emergency">
+                <span class="cc-label">Emergency · 24/7</span>
+                <a href="tel:+15559114200">+1 (555) 911-4200</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="cc-label">Address</span>
+              <p>482 Meridian Avenue, Suite 200<br>San Francisco, CA 94107</p>
+            </div>
+          </address>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#top" class="logo" aria-label="Nova Dental Care home">
+          <svg class="logo-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+            <rect width="34" height="34" rx="11" fill="#F5F1E8" />
+            <use href="#tooth" fill="#0E1F1D" />
+          </svg>
+          <span class="logo-word">Nova<em>Dental</em></span>
+        </a>
+        <p>Modern, gentle, expert dental care — designed around you, from your first visit to your best smile.</p>
+        <div class="footer-social">
+          <!-- TODO: point these at the clinic's real profiles -->
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0022 12z" />
+            </svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" />
+            </svg></a>
+          <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M22 5.9c-.7.3-1.5.6-2.4.7.8-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 00-7 3.8A11.7 11.7 0 013 4.8a4.1 4.1 0 001.3 5.5c-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.6 3.3 4a4 4 0 01-1.9.1 4.1 4.1 0 003.9 2.9A8.3 8.3 0 012 18.6a11.7 11.7 0 006.3 1.8c7.5 0 11.7-6.4 11.7-11.9v-.5c.8-.6 1.5-1.3 2-2.1z" />
+            </svg></a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Quick links">
+        <p class="footer-title">Quick Links</p>
+        <ul>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#doctors">Our Doctors</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Services">
+        <p class="footer-title">Services</p>
+        <ul>
+          <li><a href="#services">General Dentistry</a></li>
+          <li><a href="#services">Cosmetic Dentistry</a></li>
+          <li><a href="#services">Dental Implants</a></li>
+          <li><a href="#services">Orthodontics</a></li>
+          <li><a href="#services">Teeth Whitening</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <p class="footer-title">Stay Updated</p>
+        <p class="footer-note">Dental tips and clinic news, once a month.</p>
+        <form class="newsletter-form">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input type="email" id="newsletter-email" placeholder="Your email" autocomplete="email" required>
+          <button type="submit" aria-label="Subscribe"><svg width="16" height="16" aria-hidden="true">
+              <use href="#arrow" />
+            </svg></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-mark" aria-hidden="true">Nova</div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> Nova Dental Care. All rights reserved.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" aria-label="Close image"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2.5">
+        <path d="M18 6L6 18M6 6l12 12" />
+      </svg></button>
+    <img src="" alt="">
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="2.5">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg></button>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
